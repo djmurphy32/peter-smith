@@ -52,7 +52,7 @@
     "globals": "17.14.0",
     "jsdom": "31.0.1",
     "lint-staged": "17.6.0",
-    "netlify-cli": "27.19.0",
+    "netlify-cli": "27.20.1",
     "postcss": "8.5.33",
     "prettier": "3.10.1",
     "tailwindcss": "4.3.5",
